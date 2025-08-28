@@ -1,0 +1,12 @@
+/build/
+/JUCE/
+*.user
+*.sln
+*.vcxproj
+*.DS_Store
+*.dll
+*.exe
+*.so
+*.dylib
+*.o
+*.obj
